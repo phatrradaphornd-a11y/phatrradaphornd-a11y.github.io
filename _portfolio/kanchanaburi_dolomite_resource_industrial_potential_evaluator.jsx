@@ -1,3 +1,9 @@
+---
+title: "Kanchanaburi Dolomite Resource & Industrial Potential Evaluator"
+excerpt: "Kanchanaburi Dolomite Evaluator is an interactive economic geology web application designed to evaluate the potential of dolomite and limestone deposits in Kanchanaburi Province.<br/><img src='/images/Screenshot 2026-11-29 035123.png'>"
+collection: portfolio
+order: 7
+---
 import React, { useState, useMemo } from 'react';
 import { 
   Layers, MapPin, BarChart3, Database, Download, PlusCircle, 
