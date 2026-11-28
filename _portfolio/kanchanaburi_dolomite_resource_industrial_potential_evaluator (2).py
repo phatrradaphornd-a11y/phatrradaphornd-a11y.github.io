@@ -1,3 +1,9 @@
+---
+title: "kanchanaburi_dolomite_resource_industrial_potential_evaluator"
+excerpt: "anchanaburi Dolomite Evaluator is an all-in-one, single-screen application designed to assess dolomite resource potential and reserves in Kanchanaburi Province.The program operates through 4 core features:Geological Map & Sampling Locations: Displays the Kanchanaburi provincial boundary and limestone/dolomite formations (Thung Song and Ratburi Groups), plotting sample pins by their exact coordinates.Real-Time Quality Filtering: Uses interactive sliders to adjust chemical grade cutoffs—such as $\text{MgO}$ and $\text{CaO}$ purity, or $\text{SiO}_2$ and $\text{Fe}_2\text{O}_3$ impurities—to filter samples meeting specific industrial standards (e.g., glass and ceramics, refractories, or agriculture).Automated Area & Reserve Calculation: Instantly calculates potential resource area ($\text{sq.km}$), estimated minable reserves ($\text{Mt}$), and average ore grades whenever cutoffs or districts are adjusted.Data Import & Export: Allows importing real chemical assay datasets (CSV) for processing and exporting summary evaluation reports directly to CSV files.<br/><img src='/images/Screenshot 2026-11-29 003157.png'>"
+collection: portfolio
+order: 7
+---
 import React, { useState, useMemo } from 'react';
 import { 
   Layers, MapPin, BarChart3, Database, Download, PlusCircle, 
